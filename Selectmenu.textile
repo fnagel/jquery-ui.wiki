@@ -1,0 +1,71 @@
+h2. jQuery UI Selectmenu Widget
+
+This is an improved version of the jQuery UI selectmenu widget originally developed by Scott (filament group):
+[[http://filamentgroup.com/lab/jquery_ui_selectmenu_an_aria_accessible_plugin_for_styling_a_html_select/]]
+
+Please use GitHub issues for bug tracking:
+[[http://github.com/fnagel/jquery-ui/issues/labels/_selectmenu]]
+
+There a many issues to fix a the moment and I'm looking for help. Please contact me!
+
+_Party of this wiki are taken from the original description._
+
+
+h3. Demos & Download
+
+Latest version could be downloaded here: 
+
+There are currently no online demos available but you're free to take a look at the (outdated) demos at: http://filamentgroup.com/lab/jquery_ui_selectmenu_an_aria_accessible_plugin_for_styling_a_html_select/
+Demos could be viewed 
+
+
+h3. Features
+
+* *Keyboard accessibility* The keyboard events match the native select implementation of popular browsers, including support for arrow keys, enter, space, tab, home, end, page up, and page down. The menu is keyboard accessible while closed as well!
+There are currently some issues with the 
+* *ARIA support* ARIA attributes are added to the component, making this plugin an accessible replacement for a native select element (for users with modern screen readers).
+* *Different menu types* Popup or dropdown
+* *jQuery UI Widget-factory-driven* Built using the standard jQuery UI widget pattern for creating widget instances.
+* *ThemeRoller-Ready* Full theming support using jQuery UI ThemeRoller   
+* *Form label association* If there's an associated form label on the page, clicking it will focus the selectmenu widget, and its "for" attribute will properly associate with the selectmenu widget for accessibility purposes.    
+* *Option Text Formatting* The format option allows you to customize the text of every option, creating complex formatting not possible in native select elements.
+* *Optgroup support* select elements with optgroups are translated into embedded HTML lists with a content-text label matching the optgroup's label.
+* *Disabled attributes* on the select element will disable the new component as well.
+* *Quick Type-ahead* Like a native select menu, you can quickly access options by typing their first letter. Repeating a letter will iterate through the options beginning with that letter.
+* *Callback events* The selectmenu plugin provides callbacks for open, close, select, and change events, allowing you to execute scripting based on those events. The change event even triggers a change event on the original select element, allowing you to reliably track form change events.
+
+
+
+h3. Options and Configuration
+
+The following options are available in this widget:
+
+* *transferClasses:* true, transfer classes from select
+* *style:* 'popup', also available: 'dropdown'
+* *width:* null, defaults to select width, accepts a number
+* *menuWidth:* null, sets menu body separately. accepts a number
+* *handleWidth:* 26, width that the icon arrow block will hang off the edge in a 'popup' style menu
+* *maxHeight:* null, the maximum height of the menu (with support for scrolling overflow).
+* *icons:* null, an array of objects with "find" and "icon" properties. "find" is a jQuery selector, "icon" is a jQuery UI framework icon class ("ui-icon-script"). This allows you to append span elements to options for use as icons.
+* *format:* null, Accepts a function with a single argument that can be manipulated and returned with any level of manipulation you'd like
+
+
+h3. Usage
+
+Using the plugin is as simple as addressing a select element on your page and calling "selectmenu()" method on it. Like this:
+
+```js
+$('select').selectmenu();
+```
+
+
+Beyond that, you can utilize the options mentioned above using the same conventions followed by all other jQuery UI plugins.
+
+h3. Licence
+
+Dual licensed under the MIT and GPL licenses.
+
+
+h3. Donate
+
+Please consider a donation if you like this work: [[http://www.felixnagel.com/donate/]]
