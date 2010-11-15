@@ -59,8 +59,26 @@ Using the plugin is as simple as addressing a select element on your page and ca
 $('select').selectmenu();
 ```
 
-
 Beyond that, you can utilize the options mentioned above using the same conventions followed by all other jQuery UI plugins.
+
+
+
+
+h3. Methods
+
+_This guide is incomplete. To help me to add something here, please visit the issues._
+
+h4. value
+
+````js
+// read
+$('select#speedA').selectmenu("value")
+// write
+$('select#speedA').selectmenu("value", 4)
+````
+
+
+
 
 h3. Licence
 
