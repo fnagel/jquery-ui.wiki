@@ -49,7 +49,7 @@ The following options are available in this widget:
 * *icons:* null, an array of objects with "find" and "icon" properties. "find" is a jQuery selector, "icon" is a jQuery UI framework icon class ("ui-icon-script"). This allows you to append span elements to options for use as icons.
 * *format:* null, Accepts a function with a single argument that can be manipulated and returned with any level of manipulation you'd like
 * *bgImage:* null, Accepts a function with the current option as parameter. Return a string which could be used as "background-image" CSS style.
-
+* *wrapperElement:* "", Wraps all added elements into a HTML tag defined like: "<div class="wrap" />"
 
 h3. Usage
 
