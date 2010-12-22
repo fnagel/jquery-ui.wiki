@@ -6,7 +6,7 @@ This is an improved version of the jQuery UI selectmenu widget originally develo
 Please use GitHub issues for bug tracking:
 [[http://github.com/fnagel/jquery-ui/issues/labels/_selectmenu]]
 
-There a many issues to fix a the moment and I'm looking for help. Please contact me!
+There a many issues to fix a the moment and I'm looking for help.
 
 _Party of this wiki are taken from the original description._
 
@@ -14,6 +14,7 @@ _Party of this wiki are taken from the original description._
 h3. Demos & Download
 
 Latest version could be downloaded here: [[http://github.com/fnagel/jquery-ui/zipball/selectmenu]] (zip)
+A stable release (v1.1) is about to be released in early 2011.
 
 There are currently no online demos available but you're free to take a look at the (outdated) demos at: [[http://jquery-ui.googlecode.com/svn/branches/labs/selectmenu/index.html]]
 Demos could be viewed 
