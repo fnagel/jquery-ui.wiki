@@ -6,7 +6,7 @@ This is an improved version of the jQuery UI selectmenu widget originally develo
 Please use GitHub issues for bug tracking:
 [[http://github.com/fnagel/jquery-ui/issues/labels/_selectmenu]]
 
-There a many issues to fix a the moment and I'm looking for help.
+There a many issues to fix a the moment and I'm looking for help. Even this guide is incomplete. To help me to add something here, please visit the "issues":https://github.com/fnagel/jquery-ui/issues#issue/51.
 
 _Party of this wiki are taken from the original description._
 
