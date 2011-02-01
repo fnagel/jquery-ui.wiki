@@ -68,7 +68,7 @@ Beyond that, you can utilize the options mentioned above using the same conventi
 
 h3. Methods
 
-_This guide is incomplete. To help me to add something here, please visit the issues._
+_This guide is incomplete. To help me to add something here, please visit the "issues":https://github.com/fnagel/jquery-ui/issues#issue/51._
 
 h4. value
 
@@ -92,6 +92,23 @@ $('select#speedA').selectmenu("index")
 // write
 $('select#speedA').selectmenu("index", 4)
 ````
+
+
+h3. Callbacks / Events
+
+_This guide is incomplete. To help me to add something here, please visit the "issues":https://github.com/fnagel/jquery-ui/issues#issue/51._
+
+* open
+* close
+* change (fires when new option is selected)
+* select (fires even when the same option is selected)
+
+Every callback returns a object which looks like this:
+
+* index (zero-based index of the selected option)
+* option (option element itself)
+* value: (value of the option, string)
+
 
 
 h3. Licence
