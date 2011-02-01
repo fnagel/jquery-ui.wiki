@@ -96,7 +96,7 @@ $('select#speedA').selectmenu("index", 4)
 
 h3. Callbacks / Events
 
-_This guide is incomplete. To help me to add something here, please visit the "issues":https://github.com/fnagel/jquery-ui/issues#issue/51._
+Available callbacks:
 
 * open
 * close
