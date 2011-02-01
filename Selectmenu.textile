@@ -32,7 +32,7 @@ There are currently some issues with the
 * *Option Text Formatting* The format option allows you to customize the text of every option, creating complex formatting not possible in native select elements.
 * *Optgroup support* select elements with optgroups are translated into embedded HTML lists with a content-text label matching the optgroup's label.
 * *Disabled attributes* on the select element will disable the new component as well.
-* *Quick Type-ahead* Like a native select menu, you can quickly access options by typing their first letter. Repeating a letter will iterate through the options beginning with that letter.
+* *Quick Type-ahead* Like a native select menu, you can quickly access options by typing their letters. Optional: access options by typing their first letter, repeating a letter will iterate through the options beginning with that letter.
 * *Callback events* The selectmenu plugin provides callbacks for open, close, select, and change events, allowing you to execute scripting based on those events. The change event even triggers a change event on the original select element, allowing you to reliably track form change events.
 
 
@@ -49,6 +49,7 @@ The following options are available in this widget:
 * *maxHeight:* null, the maximum height of the menu (with support for scrolling overflow).
 * *icons:* null, an array of objects with "find" and "icon" properties. "find" is a jQuery selector, "icon" is a jQuery UI framework icon class ("ui-icon-script"). This allows you to append span elements to options for use as icons.
 * *format:* null, Accepts a function with a single argument that can be manipulated and returned with any level of manipulation you'd like
+* *typeAhead* set to false will disable sequential typeahead. Default: "sequential"
 * *bgImage:* null, Accepts a function with the current option as parameter. Return a string which could be used as "background-image" CSS style.
 * *wrapperElement:* "", Wraps all added elements into a HTML tag. $.wrap parameters accepted.
 
