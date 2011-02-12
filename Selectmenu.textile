@@ -16,7 +16,8 @@ h3. Demos & Download
 Latest version could be downloaded here: [[http://github.com/fnagel/jquery-ui/zipball/selectmenu]] (zip)
 A stable release (v1.1) is about to be released in early 2011.
 
-There are currently no online demos available but you're free to take a look at the (outdated) demos at: [[http://jquery-ui.googlecode.com/svn/branches/labs/selectmenu/index.html]]
+Latest demo: http://jsfiddle.net/fnagel/hsn95/5/
+Take a look at the (outdated) demos at for some possible options: [[http://jquery-ui.googlecode.com/svn/branches/labs/selectmenu/index.html]]
 Demos could be viewed 
 
 
