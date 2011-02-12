@@ -8,7 +8,7 @@ Please use GitHub issues for bug tracking:
 
 There a many issues to fix a the moment and I'm looking for help. Even this guide is incomplete. To help me to add something here, please visit the "issues":https://github.com/fnagel/jquery-ui/issues#issue/51.
 
-_Party of this wiki are taken from the original description._
+_Parts of this wiki are taken from the original description._
 
 
 h3. Demos & Download
