@@ -16,8 +16,7 @@ h3. Demos & Download
 Latest version could be downloaded here: [[http://github.com/fnagel/jquery-ui/zipball/selectmenu]] (zip)
 A stable release (v1.1) is about to be released in early 2011.
 
-There are currently no online demos available but you're free to take a look at the (outdated) demos at: [[http://jquery-ui.googlecode.com/svn/branches/labs/selectmenu/index.html]]
-Demos could be viewed 
+Demos: [[http://jsfiddle.net/fnagel/hsn95/embedded/result/]]
 
 
 h3. Features
@@ -57,7 +56,7 @@ h3. Usage
 
 Using the plugin is as simple as addressing a select element on your page and calling "selectmenu()" method on it. Like this:
 
-```js
+```
 $('select').selectmenu();
 ```
 
@@ -74,7 +73,7 @@ h4. value
 
 Retrieves or selects the value of the current option.
 
-````js
+````
 // read
 $('select#speedA').selectmenu("value")
 // write
