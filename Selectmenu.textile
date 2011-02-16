@@ -110,6 +110,18 @@ Every callback returns a object which looks like this:
 
 
 
+h3. FAQ
+
+h4. Using Selectmenu within Tabs or Lightboxes
+
+The problem is that the selectmenu is placed within a hidden element. Solution: Include jQuery Peek https://github.com/revsystems/jQuery-Peek) and init like this:
+    $("div.tabs").tabs();
+    $("select").peek("selectmenu", { options if you want... });
+
+See this issue for more information: https://github.com/fnagel/jquery-ui/issues#issue/58
+
+
+
 h3. Licence
 
 Dual licensed under the MIT and GPL licenses.
