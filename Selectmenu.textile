@@ -34,6 +34,20 @@ There are currently some issues with the
 * *Quick Type-ahead* Like a native select menu, you can quickly access options by typing their letters. Optional: access options by typing their first letter, repeating a letter will iterate through the options beginning with that letter.
 * *Callback events* The selectmenu plugin provides callbacks for open, close, select, and change events, allowing you to execute scripting based on those events. The change event even triggers a change event on the original select element, allowing you to reliably track form change events.
 
+h4. Tested Browsers
+
+Firefox 3.6.x - 4.x
+IE 6-9
+Chrome 9.x
+Safari 3.x
+Opera
+
+(latest test: 15.02.11)
+
+h5. Known problems
+
+There are some problem in IE6, but the widget is still usable. Please see: [[https://github.com/fnagel/jquery-ui/issues]]
+
 
 
 h3. Options and Configuration
