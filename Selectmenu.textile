@@ -30,7 +30,7 @@ There are currently some issues with the
 * *Form label association* If there's an associated form label on the page, clicking it will focus the selectmenu widget, and its "for" attribute will properly associate with the selectmenu widget for accessibility purposes.    
 * *Option Text Formatting* The format option allows you to customize the text of every option, creating complex formatting not possible in native select elements.
 * *Optgroup support* select elements with optgroups are translated into embedded HTML lists with a content-text label matching the optgroup's label.
-* *Disabled attributes* on the select element will disable the new component as well.
+* *Disable elements* Disable the complete selectmenu, single options or even optgroups
 * *Quick Type-ahead* Like a native select menu, you can quickly access options by typing their letters. Optional: access options by typing their first letter, repeating a letter will iterate through the options beginning with that letter.
 * *Callback events* The selectmenu plugin provides callbacks for open, close, select, and change events, allowing you to execute scripting based on those events. The change event even triggers a change event on the original select element, allowing you to reliably track form change events.
 
@@ -104,6 +104,24 @@ Retrieves or selects the index of the current option.
 $('select#speedA').selectmenu("index")
 // write
 $('select#speedA').selectmenu("index", 4)
+````
+
+
+
+h4. disable / enable
+
+Disable or enable the whole selectmenu, single options or even optgroups:
+
+````js
+// enable / disable complete selectmenu
+$('select#speedA').selectmenu('enable');
+$('select#speedA').selectmenu('disable');
+// enable / disable option, parameter is index of the option
+$('select#speedA').selectmenu('enable', 2);
+$('select#speedA').selectmenu('disable', 2);
+// enable / disable optgroup, parameter is index of the optgroup and keyword "optgroup"
+$('select#speedA').selectmenu('enable', 2, "optgroup");
+$('select#speedA').selectmenu('disable', 2, "optgroup");
 ````
 
 
