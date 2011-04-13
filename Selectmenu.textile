@@ -44,7 +44,7 @@ Opera
 
 (latest test: 15.02.11)
 
-h5. Known problems
+h4. Known problems
 
 There are some problem in IE6, but the widget is still usable. Please see: [[https://github.com/fnagel/jquery-ui/issues]]
 
@@ -140,7 +140,13 @@ Every callback returns a object which looks like this:
 * option (option element itself)
 * value: (value of the option, string)
 
-
+```
+$('select').selectmenu({
+    change: function(e, object){
+        alert(object.value);
+    }
+});
+```
 
 h3. FAQ
 
