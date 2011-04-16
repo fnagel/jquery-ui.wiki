@@ -165,6 +165,11 @@ h3. Licence
 Dual licensed under the MIT and GPL licenses.
 
 
+h3. Support
+
+Feel free to contact me at the issues bugtracking system (here at GitHub). However, please to be patient with the response. I have only a certain amount of time to support this effort and will allocate it the best I can. It is possible to sponsor development or a fix for your specific problem by placing a donation.
+
+
 h3. Donate
 
 Please consider a donation if you like this work: [[http://www.felixnagel.com/donate/]]
