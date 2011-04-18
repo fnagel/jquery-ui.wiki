@@ -153,11 +153,20 @@ h3. FAQ
 h4. Using Selectmenu within Tabs or Lightboxes
 
 The problem is that the selectmenu is placed within a hidden element. Solution: Include jQuery Peek https://github.com/revsystems/jQuery-Peek) and init like this:
+```
     $("div.tabs").tabs();
     $("select").peek("selectmenu", { options if you want... });
-
+```
 See this issue for more information: https://github.com/fnagel/jquery-ui/issues#issue/58
 
+
+h4. Add / delete / modify options
+
+Its possbible to rename an option or even add one to the selectmenu. Simply change the original select element and apply selectmenu() to it:
+```
+$('select').selectmenu();
+```
+Hint: This functionality is based upon a jQuery UI widget factory mechanism which fires the _init function again.
 
 
 h3. Licence
@@ -167,7 +176,7 @@ Dual licensed under the MIT and GPL licenses.
 
 h3. Support
 
-Feel free to contact me at the issues bugtracking system (here at GitHub). However, please to be patient with the response. I have only a certain amount of time to support this effort and will allocate it the best I can. It is possible to sponsor development or a fix for your specific problem by placing a donation.
+Feel free to contact me at the issues bugtracking system (here at GitHub). However, please to be patient with the response. I have only a certain amount of time to support this effort and will allocate it the best I can. It is possible speed up development or a fix for your specific problem by placing a donation.
 
 
 h3. Donate
