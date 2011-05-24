@@ -14,7 +14,7 @@ _Parts of this wiki are taken from the original description._
 h3. Demos & Download
 
 Latest version could be downloaded here: [[http://github.com/fnagel/jquery-ui/zipball/selectmenu]] (zip)
-A stable release (v1.1) is about to be released in early 2011.
+A stable release (v1.1) is about to be released in June 2011.
 
 Demos: [[http://jsfiddle.net/fnagel/hsn95/embedded/result/]]
 
@@ -37,12 +37,13 @@ There are currently some issues with the
 h4. Tested Browsers
 
 Firefox 3.6.x - 4.x
-IE 6-9
+IE 7-9
+IE 6 (with "problems":https://github.com/fnagel/jquery-ui/issues/120#issuecomment-1232125)
 Chrome 9.x
 Safari 3.x
 Opera
 
-(latest test: 15.02.11)
+(latest test: 25.05.11)
 
 h4. Known problems
 
