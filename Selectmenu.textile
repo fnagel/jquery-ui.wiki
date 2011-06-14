@@ -16,7 +16,7 @@ h3. Demos & Download
 Latest version could be downloaded here: [[http://github.com/fnagel/jquery-ui/zipball/selectmenu]] (zip)
 A stable release (v1.1) is about to be released in June 2011.
 
-Demos: [[http://jsfiddle.net/fnagel/hsn95/embedded/result/]]
+Demos: -[[http://jsfiddle.net/fnagel/hsn95/embedded/result/]]- (currently broken, plase use: [[http://jsfiddle.net/fnagel/GXtpC/embedded/result/]])
 
 
 h3. Features
