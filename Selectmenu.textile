@@ -3,18 +3,13 @@ h2. jQuery UI Selectmenu Widget
 This is an improved version of the jQuery UI selectmenu widget originally developed by Scott (filament group):
 [[http://filamentgroup.com/lab/jquery_ui_selectmenu_an_aria_accessible_plugin_for_styling_a_html_select/]]
 
-Please use GitHub issues for bug tracking:
-[[http://github.com/fnagel/jquery-ui/issues/labels/_selectmenu]]
-
-There a many issues to fix a the moment and I'm looking for help. Even this guide is incomplete. To help me to add something here, please visit the "issues":https://github.com/fnagel/jquery-ui/issues#issue/51.
-
 _Parts of this wiki are taken from the original description._
 
 
 h3. Demos & Download
 
-Latest version could be downloaded here: [[http://github.com/fnagel/jquery-ui/zipball/selectmenu]] (zip)
-A stable release (v1.1) is about to be released in June 2011.
+Latest development version: [[http://github.com/fnagel/jquery-ui/zipball/selectmenu]] (zip)
+Latest stable release (v1.1): [[https://github.com/fnagel/jquery-ui/zipball/selectmenu_v1.1.0]] (zip)
 
 Demos: -[[http://jsfiddle.net/fnagel/hsn95/embedded/result/]]- (currently broken, plase use: [[http://jsfiddle.net/fnagel/GXtpC/embedded/result/]])
 
@@ -36,18 +31,18 @@ There are currently some issues with the
 
 h4. Tested Browsers
 
-Firefox 3.6.x - 4.x
+Firefox 3.6 - 5.x
 IE 7-9
-IE 6 (with "problems":https://github.com/fnagel/jquery-ui/issues/120#issuecomment-1232125)
-Chrome 9.x
+IE 6 (with "problems":https://github.com/fnagel/jquery-ui/issues?labels=IE%2C_selectmenu&sort=created&direction=desc&state=open&page=1)
+Chrome latest
 Safari 3.x
-Opera
+Opera latest
 
 (latest test: 25.05.11)
 
 h4. Known problems
 
-There are some problem in IE6, but the widget is still usable. Please see: [[https://github.com/fnagel/jquery-ui/issues]]
+There are some problem but the widget is usable in every browser. We have a lot of feature requests and I’m looking for help. Even this guide is incomplete... Please see: [[https://github.com/fnagel/jquery-ui/issues]]
 
 
 
@@ -175,9 +170,12 @@ h3. Licence
 Dual licensed under the MIT and GPL licenses.
 
 
-h3. Support
+h3. Support and Bugtracking
 
 Feel free to contact me at the issues bugtracking system (here at GitHub). However, please to be patient with the response. I have only a certain amount of time to support this effort and will allocate it the best I can. It is possible speed up development or a fix for your specific problem by placing a donation.
+
+Please use GitHub issues for bug tracking:
+[[http://github.com/fnagel/jquery-ui/issues/labels/_selectmenu]]
 
 
 h3. What's next?
