@@ -121,6 +121,11 @@ $('select#speedA').selectmenu('disable', 2, "optgroup");
 ```
 
 
+Please not: When you need to exclude the disabled select from your form (for example when using serialize) you need to do something like this:
+```
+$('select').attr("disabled", "disabled").selectmenu('disable');
+```
+
 h3. Callbacks / Events
 
 Available callbacks:
