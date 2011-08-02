@@ -5,6 +5,7 @@ This is an improved version of the jQuery UI selectmenu widget originally develo
 
 _Parts of this wiki are taken from the original description._
 
+_Please note: This guide could be incomplete or have pending changes._
 
 h3. Demos & Download
 
@@ -30,18 +31,17 @@ h3. Features
 
 h4. Tested Browsers
 
-Firefox 3.6 - 5.x
-IE 7-9
-IE 6 (with "problems":https://github.com/fnagel/jquery-ui/issues?labels=IE%2C_selectmenu&sort=created&direction=desc&state=open&page=1)
+Firefox 3.6 - 6.x
+IE 6-8
 Chrome latest
 Safari 3.x
 Opera latest
 
-(latest test: 25.05.11)
+(latest complete test: 25.05.11)
 
 h4. Known problems
 
-There are some problem but the widget is usable in every browser. We have a lot of feature requests and I’m looking for help. Even this guide is incomplete... Please see: [[https://github.com/fnagel/jquery-ui/issues]]
+There are some minor problems but the widget is usable in every browser. We have a lot of feature requests and I’m looking for help. Even this guide is incomplete... Please see: [[https://github.com/fnagel/jquery-ui/issues]]
 
 
 
@@ -67,9 +67,10 @@ Using the plugin is as simple as addressing a select element on your page and ca
 
 ```
 $('select').selectmenu();
+$('select').selectmenu({ optionName1: 'optionValue1', optionName2: optionValue2 );
 ```
 
-Beyond that, you can utilize the options mentioned above using the same conventions followed by all other jQuery UI plugins.
+Beyond that, you can utilize the options and methods mentioned using the same conventions followed by all other jQuery UI plugins.
 
 
 
@@ -162,11 +163,11 @@ See "this issue":https://github.com/fnagel/jquery-ui/issues#issue/58 for more in
 
 h4. Add / delete / modify options
 
-Its possbible to rename an option or even add one to the selectmenu. Simply change the original select element and apply selectmenu() to it:
+Its possbible to rename an option or even add one to the selectmenu. Simply change the original select element and apply selectmenu() to it (again):
 ```
 $('select').selectmenu();
 ```
-Hint: This functionality is based upon a jQuery UI widget factory mechanism which fires the _init function again.
+Hint: This functionality is based upon a jQuery UI widget factory mechanism which fires the _init function again. There is no need to re-set the options.
 
 
 h3. Licence
@@ -188,6 +189,7 @@ Please see here for how to post a bug:
 h3. What's next?
 
 See milestones: [[https://github.com/fnagel/jquery-ui/issues/milestones]]
+
 
 h3. Donate
 
