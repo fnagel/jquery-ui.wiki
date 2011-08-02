@@ -19,9 +19,9 @@ h3. Features
 
 * *Keyboard accessibility* The keyboard events match the native select implementation of popular browsers, including support for arrow keys, enter, space, tab, home, end, page up, and page down. The menu is keyboard accessible while closed as well!
 * *ARIA support* ARIA attributes are added to the component, making this plugin an accessible replacement for a native select element (for users with modern screen readers).
-* *Different menu types* Popup or dropdown
+* *Different menu types* Popup or dropdown (like native select)
 * *jQuery UI Widget-factory-driven* Built using the standard jQuery UI widget pattern for creating widget instances.
-* *Image support* Comes with andvanced image support, see background_image.html demo file
+* *Image support* Comes with advanced image support, see background_image.html demo file
 * *ThemeRoller-Ready* Full theming support using jQuery UI ThemeRoller   
 * *Form label association* If there's an associated form label on the page, clicking it will focus the selectmenu widget, and its "for" attribute will properly associate with the selectmenu widget for accessibility purposes.    
 * *Option Text Formatting* The format option allows you to customize the text of every option, creating complex formatting not possible in native select elements.
