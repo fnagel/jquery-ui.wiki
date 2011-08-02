@@ -183,7 +183,8 @@ Please use GitHub issues for bug tracking:
 [[http://github.com/fnagel/jquery-ui/issues/labels/_selectmenu]]
 
 Please see here for how to post a bug:
-https://github.com/fnagel/jquery-ui/issues/61
+[[https://github.com/fnagel/jquery-ui/issues/61]]
+
 
 h3. What's next?
 
