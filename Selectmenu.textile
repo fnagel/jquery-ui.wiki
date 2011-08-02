@@ -21,6 +21,7 @@ h3. Features
 * *ARIA support* ARIA attributes are added to the component, making this plugin an accessible replacement for a native select element (for users with modern screen readers).
 * *Different menu types* Popup or dropdown
 * *jQuery UI Widget-factory-driven* Built using the standard jQuery UI widget pattern for creating widget instances.
+* *Image support* Comes with andvanced image support, see background_image.html demo file
 * *ThemeRoller-Ready* Full theming support using jQuery UI ThemeRoller   
 * *Form label association* If there's an associated form label on the page, clicking it will focus the selectmenu widget, and its "for" attribute will properly associate with the selectmenu widget for accessibility purposes.    
 * *Option Text Formatting* The format option allows you to customize the text of every option, creating complex formatting not possible in native select elements.
