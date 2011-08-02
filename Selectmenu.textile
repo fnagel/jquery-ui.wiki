@@ -17,7 +17,6 @@ Demos: -[[http://jsfiddle.net/fnagel/hsn95/embedded/result/]]- (currently broken
 h3. Features
 
 * *Keyboard accessibility* The keyboard events match the native select implementation of popular browsers, including support for arrow keys, enter, space, tab, home, end, page up, and page down. The menu is keyboard accessible while closed as well!
-There are currently some issues with the 
 * *ARIA support* ARIA attributes are added to the component, making this plugin an accessible replacement for a native select element (for users with modern screen readers).
 * *Different menu types* Popup or dropdown
 * *jQuery UI Widget-factory-driven* Built using the standard jQuery UI widget pattern for creating widget instances.
