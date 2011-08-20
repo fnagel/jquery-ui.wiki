@@ -5,7 +5,7 @@ This is an improved version of the jQuery UI selectmenu widget originally develo
 
 _Parts of this wiki are taken from the original description._
 
-_Please note: This guide could be incomplete or have pending changes._
+_Please note: This guide might be incomplete or have pending changes._
 
 h3. Demos & Download
 
