@@ -10,9 +10,13 @@ _Please note: This guide might be incomplete or have pending changes._
 h3. Demos & Download
 
 Latest development version: [[http://github.com/fnagel/jquery-ui/zipball/selectmenu]] (zip)
-Latest stable release (v1.1): [[https://github.com/fnagel/jquery-ui/zipball/selectmenu_v1.1.0]] (zip)
+Latest stable release (v1.2): [[https://github.com/fnagel/jquery-ui/zipball/selectmenu_v1.2.0]] (zip)
 
 Demos: -[[http://jsfiddle.net/fnagel/hsn95/embedded/result/]]- (currently broken, plase use: [[http://jsfiddle.net/fnagel/GXtpC/embedded/result/]])
+
+Please note: 
+Both versions come with jQuery 1.6.2 and jQuery UI 1.8.16.
+There is a new UI 1.9.x compatible, built from scratch version, please see issue #140.
 
 
 h3. Features
@@ -27,7 +31,7 @@ h3. Features
 * *Option Text Formatting* The format option allows you to customize the text of every option, creating complex formatting not possible in native select elements.
 * *Optgroup support* select elements with optgroups are translated into embedded HTML lists with a content-text label matching the optgroup's label.
 * *Disable elements* Disable the complete selectmenu, single options or even optgroups
-* *Quick Type-ahead* Like a native select menu, you can quickly access options by typing their letters. Optional: access options by typing their first letter, repeating a letter will iterate through the options beginning with that letter.
+* *Quick Type-ahead* Like a native select menu, you can quickly access options by typing their letters.
 * *Callback events* The selectmenu plugin provides callbacks for open, close, select, and change events, allowing you to execute scripting based on those events. The change event even triggers a change event on the original select element, allowing you to reliably track form change events.
 
 h4. Tested Browsers
@@ -38,7 +42,7 @@ Chrome latest
 Safari 3.x
 Opera latest
 
-(latest complete test: 25.05.11)
+(latest complete test: 06.11.11)
 
 h4. Known problems
 
@@ -58,7 +62,7 @@ The following options are available in this widget:
 * *maxHeight:* null, the maximum height of the menu (with support for scrolling overflow).
 * *icons:* null, an array of objects with "find" and "icon" properties. "find" is a jQuery selector, "icon" is a jQuery UI framework icon class ("ui-icon-script"). This allows you to append span elements to options for use as icons.
 * *format:* null, Accepts a function with a single argument that can be manipulated and returned with any level of manipulation you'd like
-* *typeAhead* set to false will disable sequential typeahead. Default: "sequential"
+* *typeAhead* sets timeout delay given for the type ahead. Default: 1000
 * *bgImage:* null, Accepts a function with the current option as parameter. Return a string which could be used as "background-image" CSS style.
 * *wrapperElement:* "", Wraps all added elements into a HTML tag. $.wrap parameters accepted.
 
@@ -160,7 +164,7 @@ The problem is that the selectmenu is placed within a hidden element. Solution: 
     $("select").peek("selectmenu", { options if you want... });
 ```
 See "this issue":https://github.com/fnagel/jquery-ui/issues#issue/58 for more information.
-
+Update: seems to be fixed since v1.2
 
 h4. Add / delete / modify options
 
