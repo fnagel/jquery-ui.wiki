@@ -72,7 +72,7 @@ Using the plugin is as simple as addressing a select element on your page and ca
 
 ```
 $('select').selectmenu();
-$('select').selectmenu({ optionName1: 'optionValue1', optionName2: optionValue2 );
+$('select').selectmenu({ optionName1: 'optionValue1', optionName2: optionValue2 });
 ```
 
 Beyond that, you can utilize the options and methods mentioned using the same conventions followed by all other jQuery UI plugins.
