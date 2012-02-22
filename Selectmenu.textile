@@ -194,7 +194,7 @@ Please see here for how to post a bug:
 h3. What's next?
 
 See milestones: [[https://github.com/fnagel/jquery-ui/issues/milestones]]
-Official jQuery UI Selectmenu Widget, see #140
+Official jQuery UI Selectmenu Widget, see [[https://github.com/fnagel/jquery-ui/issues/140]]
 
 
 h3. Donate
