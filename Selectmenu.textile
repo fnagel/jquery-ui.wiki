@@ -67,6 +67,7 @@ The following options are available in this widget:
 * *wrapperElement:* Wraps all added elements into a HTML tag. $.wrap parameters accepted.
 * *transferClasses:* Transfer classes from select (removed in latest version, use widget method instead)
 * *appendTo*: Where to append the Selectmenu list (ul tag)
+* *escapeHtml:* additional HTML escaping (not needed in most cases)
 
 h3. Usage
 
@@ -110,6 +111,22 @@ $('select#speedA').selectmenu("index", 4)
 ```
 
 
+h4. widget
+
+Returns the button link <a> and the menu list (ul). Useful to add additional CSS classes.
+
+```
+$('select#speedA').selectmenu("widget")
+```
+
+
+h4. destroy
+
+Removes added elements and events, restore original select.
+
+```
+$('select#speedA').selectmenu("destroy")
+```
 
 h4. disable / enable
 
