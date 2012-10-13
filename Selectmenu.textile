@@ -10,13 +10,11 @@ _Please note: This guide might be incomplete or have pending changes._ Be brave!
 h3. Demos & Download
 
 Latest development version: [[http://github.com/fnagel/jquery-ui/zipball/selectmenu]] (zip)
-Latest stable release (v1.2): [[https://github.com/fnagel/jquery-ui/zipball/selectmenu_v1.2.0]] (zip)
+Latest stable release (v1.3): [[https://github.com/fnagel/jquery-ui/zipball/selectmenu_v1.3.0]] (zip)
 
 Demos: [[http://jsfiddle.net/fnagel/GXtpC/embedded/result/]]
 
-Please note: 
-Both versions come with jQuery 1.6.2 and jQuery UI 1.8.16.
-There is a new UI 1.9.x compatible, built from scratch version, please see issue #140.
+Please note: There is a new UI 1.9.x compatible, built from scratch version, please see issue #140.
 
 
 h3. Features
