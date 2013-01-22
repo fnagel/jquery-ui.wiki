@@ -202,7 +202,7 @@ h3. Support and Bugtracking
 Feel free to contact me at the issues bugtracking system (here at GitHub). However, please to be patient with the response. I have only a certain amount of time to support this effort and will allocate it the best I can. It is possible speed up development or a fix for your specific problem by placing a donation.
 
 Please use GitHub issues for bug tracking:
-[[http://github.com/fnagel/jquery-ui/issues/labels/_selectmenu]]
+[[http://github.com/fnagel/jquery-ui/issues]]
 
 Please see here for how to post a bug:
 [[https://github.com/fnagel/jquery-ui/issues/61]]
