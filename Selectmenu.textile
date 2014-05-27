@@ -183,6 +183,10 @@ The problem is that the selectmenu is placed within a hidden element. Solution: 
 See "this issue":https://github.com/fnagel/jquery-ui/issues#issue/58 for more information.
 Update: seems to be fixed since v1.2
 
+h4. Using Selectmenu with jQuery UI Dialog
+
+Make sure to specify the appendTo option to ensure that the selectmenu is appended *inside* the dialog, otherwise the first input element in the dialog will get focus (and keystrokes) and NOT the selectmenu widget.
+
 h4. Add / delete / modify options
 
 Its possbible to rename an option or even add one to the selectmenu. Simply change the original select element and apply selectmenu() to it (again):
