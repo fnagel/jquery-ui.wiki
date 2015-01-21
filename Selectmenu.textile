@@ -53,7 +53,7 @@ h3. Options and Configuration
 The following options are available in this widget:
 
 * *style:* 'popup' or 'dropdown' style
-* *width:* Defaults to select width, accepts a number, fallback is native selec width
+* *width:* Defaults to select width, accepts a number, fallback is native select width
 * *menuWidth:* Sets menu body separately. accepts a number
 * *handleWidth:* Width that the icon arrow block will hang off the edge in a 'popup' style menu
 * *maxHeight:* >The maximum height of the menu (with support for scrolling overflow).
